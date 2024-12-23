@@ -88,7 +88,7 @@ bind p jp
 
 ## 绕过 multibind 限制的方法
 
-#### `mouse_x` / `mouse_y`
+### `mouse_x` / `mouse_y`
 
 没想到吧，视角的转动也是由 bind 控制的！可见 cfg 是 CS2 不可分割的一部分😀
 
@@ -147,7 +147,7 @@ bind mouse_x "mouse_x_task;yaw"
 bind mouse_y "mouse_y_task;pitch"
 ```
 
-#### 利用无线电轮盘
+### 利用无线电轮盘
 
 打开无线电轮盘，利用滚轮可以切换，一共三个轮盘，每个轮盘 8 个槽位 ，一共 3*8=24 个槽位。
 
@@ -221,7 +221,7 @@ cl_radial_radio_tap_to_ping 0
 
 具体不在此处展开，有一个提示：把 jump 和 attack 放进一个 alias 会出现莫名其妙的问题。即不要出现 `alias A "+jump;-jump;-attack;-attack2"` 这样的代码。你应该新建一个 cfg 文件，在里面写入 `+jump;-jump;-attack;-attack2` ，再 `alias A exec 你刚才新建的cfg文件`
 
-#### 真神——`exec_async`
+### 真神——`exec_async`
 
 上面两个方法都有它的缺点
 
