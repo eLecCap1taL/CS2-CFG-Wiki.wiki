@@ -37,3 +37,5 @@
 > 例如在 `autoexec.cfg` 中另起一行，填写 `exec jiting.cfg` 来自动加载上文提到的 CFG 文件.
 
 5E 需要去 5E 平台的 5ebox 内额外配置启动项。完美平台会自动使用 steam 内的启动项。
+
+[下一章节](https://github.com/eLecCap1taL/CS2-CFG-Wiki/wiki/3-%E7%AE%80%E5%8D%95%E7%9A%84%E6%8C%87%E4%BB%A4)
