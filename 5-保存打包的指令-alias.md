@@ -375,3 +375,5 @@ bind p "B;+A"
 到目前为止，你已经基本学会了 cfg 所需要的一切。😎 是的，`bind`，`alias`，和一些游戏内置的动作指令，就是这些。`cfg` 并没有什么复杂的语法，它是逻辑的盛宴。
 
 假设 alias 的数量没有上限的话，cfg 就是图灵完备的。`alias` 给 cfg 带来了无限可能，非常重要。在后面的学习中，你还会经常见到它
+
+[下一章节](https://github.com/eLecCap1taL/CS2-CFG-Wiki/wiki/6-%E6%8E%A7%E5%88%B6%E5%8F%B0%E5%8F%98%E9%87%8F)
