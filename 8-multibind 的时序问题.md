@@ -136,3 +136,7 @@ bind p "alias A say 2;alias fix_cmd A;incrementvar fix 0 0 0 | grep ~"
 > 非常奇怪对吧，但事实就是这样，这是一个经验性的事实 😂 
 > 至于为什么还要有一个 `fix_cmd`，是因为 `fix` 被覆盖成 cvar 后，它作为 alias 的内容就不能再被更改了。因此我们把 `fix` 提前定义为 `fix_cmd`，之后对 `fix_cmd` 做修改，就可以达到修改 `fix` 的 alias 内容的效果。
 > `incrementvar` 后面的 ` | grep ~` 也是一个管道符用法，它的大概左右是接受掉 `incrementvar` 的内容输出，防止控制台刷屏
+
+### 其他方法
+
+还有很多其他的方法。有趣的是，这些方法曾经都不只是能修复时序错误，而且还能绕过 multibind 限制，只不过被修复了。但它们大多依然可以用于修复 multibind 更新带来的 bind 时序错误
